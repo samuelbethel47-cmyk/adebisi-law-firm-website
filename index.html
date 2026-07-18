@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adebisi Akinwale & Associates Law Firms | Trusted Legal Counsel</title>
+<meta name="description" content="Adebisi Akinwale & Associates Law Firms — trusted attorneys at law offering family law, criminal defense, property & real estate, maritime, and corporate legal services. Schedule a consultation today.">
+<meta name="keywords" content="law firm, attorney at law, family lawyer, criminal lawyer, property lawyer, maritime lawyer, corporate lawyer, legal consultation, real estate lawyer, legal services">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-deep:#0A1628;
+    --navy:#13294B;
+    --navy-soft:#1C3660;
+    --gold:#C9A227;
+    --gold-light:#E8C766;
+    --gray-bg:#F5F6F7;
+    --gray-line:#E3E6EA;
+    --gray-text:#4B5563;
+    --white:#FFFFFF;
+    --ink:#0F1B2D;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:600;color:var(--navy-deep);letter-spacing:-0.01em;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+  .eyebrow{
+    font-size:12.5px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;
+    color:var(--gold);display:flex;align-items:center;gap:10px;margin-bottom:14px;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--gold);display:inline-block;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:15px 30px;font-weight:600;font-size:14.5px;letter-spacing:0.02em;
+    border-radius:2px;cursor:pointer;border:1px solid transparent;transition:all .25s ease;
+    white-space:nowrap;
+  }
+  .btn-gold{background:var(--gold);color:var(--navy-deep);}
+  .btn-gold:hover{background:var(--gold-light);transform:translateY(-1px);}
+  .btn-outline{border-color:rgba(255,255,255,0.35);color:var(--white);}
+  .btn-outline:hover{border-color:var(--white);background:rgba(255,255,255,0.06);}
+  .btn-outline-navy{border-color:var(--navy);color:var(--navy);}
+  .btn-outline-navy:hover{background:var(--navy);color:var(--white);}
+
+  /* Colonnade signature motif */
+  .colonnade{position:absolute;inset:0;display:flex;justify-content:space-between;pointer-events:none;opacity:0.5;overflow:hidden;}
+  .colonnade span{width:1px;background:linear-gradient(to bottom, rgba(201,162,39,0.55), rgba(201,162,39,0));height:100%;}
+  .colonnade span:nth-child(odd){opacity:0.35;}
+  .colonnade span:nth-child(3n){opacity:0.7;width:2px;}
+
+  /* Header */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    background:rgba(10,22,40,0.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(201,162,39,0.15);
+    transition:background .3s ease;
+  }
+  .nav-row{display:flex;align-items:center;justify-content:space-between;height:84px;}
+  .brand{display:flex;flex-direction:column;line-height:1.15;}
+  .brand-name{font-family:'Playfair Display',serif;font-size:19px;font-weight:700;color:var(--white);}
+  .brand-name em{color:var(--gold);font-style:normal;}
+  .brand-sub{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-top:3px;}
+  nav.primary-nav{display:flex;gap:34px;}
+  nav.primary-nav a{
+    font-size:13.5px;font-weight:500;color:rgba(255,255,255,0.82);position:relative;padding:6px 0;
+    transition:color .2s ease;
+  }
+  nav.primary-nav a:hover{color:var(--white);}
+  nav.primary-nav a::after{
+    content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .25s ease;
+  }
+  nav.primary-nav a:hover::after{width:100%;}
+  .header-actions{display:flex;align-items:center;gap:20px;}
+  .header-phone{display:flex;align-items:center;gap:8px;color:var(--white);font-size:13.5px;font-weight:600;}
+  .header-phone svg{width:15px;height:15px;stroke:var(--gold);}
+  .menu-toggle{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+  .menu-toggle span{display:block;width:22px;height:2px;background:var(--white);margin:5px 0;}
+
+  /* Hero */
+  .hero{
+    position:relative;background:linear-gradient(160deg,var(--navy-deep) 0%,var(--navy) 62%,var(--navy-soft) 100%);
+    padding:180px 0 120px;overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr 0.85fr;gap:60px;align-items:center;position:relative;z-index:2;}
+  .hero h1{
+    font-size:clamp(36px,4.6vw,58px);line-height:1.12;color:var(--white);font-weight:700;margin-bottom:24px;
+  }
+  .hero h1 em{color:var(--gold);font-style:normal;}
+  .hero p.lede{color:rgba(255,255,255,0.72);font-size:17px;max-width:540px;margin-bottom:38px;}
+  .hero-ctas{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:52px;}
+  .hero-tags{display:flex;gap:10px;flex-wrap:wrap;}
+  .hero-tag{
+    font-size:11.5px;letter-spacing:0.06em;text-transform:uppercase;color:rgba(255,255,255,0.65);
+    border:1px solid rgba(255,255,255,0.18);padding:8px 14px;border-radius:2px;
+  }
+  .hero-panel{
+    position:relative;background:rgba(255,255,255,0.04);border:1px solid rgba(201,162,39,0.28);
+    padding:38px 34px;backdrop-filter:blur(6px);
+  }
+  .hero-panel::before{content:"";position:absolute;top:-1px;left:-1px;width:34px;height:34px;border-top:2px solid var(--gold);border-left:2px solid var(--gold);}
+  .hero-panel::after{content:"";position:absolute;bottom:-1px;right:-1px;width:34px;height:34px;border-bottom:2px solid var(--gold);border-right:2px solid var(--gold);}
+  .hero-panel h3{color:var(--white);font-size:20px;margin-bottom:6px;}
+  .hero-panel p{color:rgba(255,255,255,0.6);font-size:13.5px;margin-bottom:26px;}
+  .hero-form input,.hero-form select,.hero-form textarea{
+    width:100%;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.18);color:var(--white);
+    padding:13px 14px;font-size:13.5px;font-family:inherit;margin-bottom:12px;border-radius:2px;
+  }
+  .hero-form input::placeholder,.hero-form textarea::placeholder{color:rgba(255,255,255,0.4);}
+  .hero-form label{display:none;}
+  .hero-form .btn{width:100%;margin-top:4px;}
+
+  section{padding:110px 0;}
+  .section-head{max-width:640px;margin-bottom:56px;}
+  .section-head h2{font-size:clamp(28px,3.4vw,40px);line-height:1.2;}
+  .section-head p{color:var(--gray-text);font-size:15.5px;margin-top:16px;}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+  .section-head.center .eyebrow{justify-content:center;}
+  .section-head.center .eyebrow::before{display:none;}
+
+  /* About */
+  .about{background:var(--white);}
+  .about-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:70px;align-items:center;}
+  .about-visual{
+    position:relative;aspect-ratio:4/5;background:var(--navy-deep);overflow:hidden;
+  }
+  .about-visual .colonnade span{background:linear-gradient(to bottom, rgba(201,162,39,0.7), rgba(201,162,39,0.05));}
+  .about-visual .quote-mark{
+    position:absolute;bottom:32px;left:32px;right:32px;color:var(--white);z-index:2;
+  }
+  .about-visual .quote-mark .big{font-family:'Playfair Display',serif;font-size:56px;color:var(--gold);line-height:0.6;display:block;margin-bottom:10px;}
+  .about-visual .quote-mark p{color:rgba(255,255,255,0.85);font-size:15px;font-style:italic;}
+  .about-body p{color:var(--gray-text);margin-bottom:18px;font-size:15.5px;}
+  .about-points{list-style:none;margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .about-points li{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:var(--navy-deep);font-weight:600;}
+  .about-points li svg{width:16px;height:16px;stroke:var(--gold);flex-shrink:0;margin-top:2px;}
+
+  /* Practice areas */
+  .practice{background:var(--gray-bg);position:relative;}
+  .practice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--gray-line);border:1px solid var(--gray-line);}
+  .practice-card{background:var(--white);padding:38px 34px;transition:background .25s ease;position:relative;}
+  .practice-card:hover{background:var(--navy-deep);}
+  .practice-card:hover h3,.practice-card:hover p{color:var(--white);}
+  .practice-card:hover .p-icon{background:var(--gold);}
+  .practice-card:hover .p-icon svg{stroke:var(--navy-deep);}
+  .practice-card:hover li{color:rgba(255,255,255,0.68);}
+  .practice-card:hover li::before{background:var(--gold);}
+  .p-icon{
+    width:46px;height:46px;border:1px solid var(--gold);display:flex;align-items:center;justify-content:center;
+    margin-bottom:22px;transition:all .25s ease;
+  }
+  .p-icon svg{width:22px;height:22px;stroke:var(--gold);transition:stroke .25s ease;}
+  .practice-card h3{font-size:19px;margin-bottom:10px;transition:color .25s ease;}
+  .practice-card p{color:var(--gray-text);font-size:13.5px;margin-bottom:18px;transition:color .25s ease;}
+  .practice-card ul{list-style:none;}
+  .practice-card li{
+    font-size:13px;color:var(--gray-text);padding-left:16px;position:relative;margin-bottom:8px;transition:color .25s ease;
+  }
+  .practice-card li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:1px;background:var(--gold);}
+
+  /* Why choose us */
+  .why{background:var(--navy-deep);color:var(--white);position:relative;overflow:hidden;}
+  .why-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:70px;align-items:start;position:relative;z-index:2;}
+  .why .section-head h2{color:var(--white);}
+  .why .section-head p{color:rgba(255,255,255,0.65);}
+  .why-list{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,0.1);}
+  .why-item{background:var(--navy-deep);padding:26px 22px;}
+  .why-item .num{font-family:'Playfair Display',serif;color:var(--gold);font-size:14px;display:block;margin-bottom:10px;}
+  .why-item h4{color:var(--white);font-size:15.5px;margin-bottom:6px;}
+  .why-item p{color:rgba(255,255,255,0.55);font-size:13px;}
+
+  /* Testimonials */
+  .testimonials{background:var(--gray-bg);}
+  .t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+  .t-card{background:var(--white);padding:32px 28px;border-top:3px solid var(--gold);box-shadow:0 1px 3px rgba(10,22,40,0.06);}
+  .t-card .stars{color:var(--gold);font-size:13px;letter-spacing:2px;margin-bottom:16px;}
+  .t-card p.quote{font-size:14.5px;color:var(--navy-deep);font-style:italic;margin-bottom:22px;line-height:1.7;}
+  .t-person{display:flex;align-items:center;gap:12px;}
+  .t-avatar{
+    width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--gold);
+    display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:700;font-size:14px;
+  }
+  .t-name{font-size:13.5px;font-weight:700;color:var(--navy-deep);}
+  .t-role{font-size:12px;color:var(--gray-text);}
+
+  /* FAQ */
+  .faq{background:var(--white);}
+  .faq-wrap{max-width:820px;margin:0 auto;}
+  .faq-item{border-bottom:1px solid var(--gray-line);}
+  .faq-q{
+    display:flex;align-items:center;justify-content:space-between;padding:26px 4px;cursor:pointer;
+    font-family:'Playfair Display',serif;font-size:17px;color:var(--navy-deep);font-weight:600;
+  }
+  .faq-q .plus{font-family:'Inter',sans-serif;color:var(--gold);font-size:22px;font-weight:300;transition:transform .25s ease;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-item.open .faq-a{max-height:220px;}
+  .faq-a p{padding:0 4px 26px;color:var(--gray-text);font-size:14.5px;max-width:640px;}
+
+  /* Contact */
+  .contact{background:var(--gray-bg);}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:start;}
+  .contact-info h2{margin-bottom:16px;}
+  .contact-info > p{color:var(--gray-text);font-size:15px;margin-bottom:36px;}
+  .contact-line{display:flex;align-items:center;gap:14px;margin-bottom:20px;}
+  .contact-line .ic{
+    width:42px;height:42px;background:var(--navy-deep);display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .contact-line .ic svg{width:18px;height:18px;stroke:var(--gold);}
+  .contact-line .lbl{font-size:11.5px;text-transform:uppercase;letter-spacing:0.08em;color:var(--gray-text);}
+  .contact-line .val{font-size:15.5px;font-weight:700;color:var(--navy-deep);}
+  .quick-actions{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap;}
+  .quick-actions .btn{padding:13px 22px;font-size:13.5px;}
+  .whatsapp-btn{background:#25D366;color:var(--white);}
+  .whatsapp-btn:hover{background:#1ebc59;}
+  .contact-form{background:var(--white);padding:40px;box-shadow:0 1px 3px rgba(10,22,40,0.06);border-top:3px solid var(--navy-deep);}
+  .contact-form h3{font-size:19px;margin-bottom:6px;}
+  .contact-form > p{color:var(--gray-text);font-size:13.5px;margin-bottom:26px;}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .contact-form label{display:block;font-size:12px;font-weight:600;color:var(--navy-deep);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.04em;}
+  .field{margin-bottom:18px;}
+  .contact-form input,.contact-form select,.contact-form textarea{
+    width:100%;border:1px solid var(--gray-line);padding:12px 14px;font-size:14px;font-family:inherit;border-radius:2px;
+    background:var(--gray-bg);
+  }
+  .contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:2px solid var(--gold);outline-offset:1px;}
+  .contact-form textarea{resize:vertical;min-height:100px;}
+  .contact-form .btn{width:100%;margin-top:6px;}
+  .form-note{font-size:11.5px;color:var(--gray-text);margin-top:14px;text-align:center;}
+
+  /* Sticky mobile CTA */
+  .sticky-cta{
+    position:fixed;bottom:0;left:0;right:0;z-index:90;display:none;
+    background:var(--navy-deep);border-top:1px solid rgba(201,162,39,0.3);padding:12px 16px;
+    gap:10px;
+  }
+  .sticky-cta a{flex:1;text-align:center;padding:13px;font-size:13px;font-weight:700;border-radius:2px;}
+  .sticky-cta .call{background:var(--gold);color:var(--navy-deep);}
+  .sticky-cta .wa{background:#25D366;color:var(--white);}
+
+  /* Footer */
+  footer{background:var(--navy-deep);color:rgba(255,255,255,0.6);padding-top:80px;position:relative;overflow:hidden;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:50px;padding-bottom:56px;position:relative;z-index:2;}
+  .footer-brand .brand-name{font-size:21px;margin-bottom:14px;}
+  .footer-brand p{font-size:13.5px;line-height:1.8;max-width:280px;color:rgba(255,255,255,0.55);}
+  footer h5{color:var(--white);font-size:13px;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:20px;font-family:'Inter',sans-serif;font-weight:700;}
+  footer ul{list-style:none;}
+  footer ul li{margin-bottom:12px;}
+  footer ul li a{font-size:13.5px;color:rgba(255,255,255,0.6);transition:color .2s ease;}
+  footer ul li a:hover{color:var(--gold);}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,0.1);padding:26px 0;display:flex;justify-content:space-between;
+    font-size:12.5px;color:rgba(255,255,255,0.45);position:relative;z-index:2;flex-wrap:wrap;gap:10px;
+  }
+  .footer-bottom .legal-links{display:flex;gap:22px;}
+  .footer-bottom .legal-links a:hover{color:var(--gold);}
+
+  @media (max-width:960px){
+    .hero-grid,.about-grid,.why-grid,.contact-grid{grid-template-columns:1fr;}
+    .practice-grid{grid-template-columns:repeat(2,1fr);}
+    .t-grid{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .why-list{grid-template-columns:1fr;}
+  }
+  @media (max-width:760px){
+    nav.primary-nav,.header-phone{display:none;}
+    .menu-toggle{display:block;}
+    .hero{padding:150px 0 90px;}
+    .practice-grid{grid-template-columns:1fr;}
+    .about-points{grid-template-columns:1fr;}
+    .form-row{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;gap:36px;}
+    .sticky-cta{display:flex;}
+    body{padding-bottom:64px;}
+    section{padding:76px 0;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{transition:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-row">
+    <a href="#top" class="brand">
+      <span class="brand-name">Adebisi Akinwale <em>&</em> Associates</span>
+      <span class="brand-sub">Law Firms</span>
+    </a>
+    <nav class="primary-nav">
+      <a href="#about">About</a>
+      <a href="#practice">Practice Areas</a>
+      <a href="#why">Why Us</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-phone" href="tel:08080449653">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        0808 044 9653
+      </a>
+      <a href="#contact" class="btn btn-gold">Schedule a Consultation</a>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="colonnade">
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span>
+  </div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow" style="color:var(--gold)">Attorneys at Law · Est. Client Trust</div>
+      <h1>Trusted Legal Solutions. <em>Proven Results.</em><br>Dedicated Representation.</h1>
+      <p class="lede">At Adebisi Akinwale &amp; Associates Law Firms, we provide strategic legal counsel, powerful advocacy, and personalized legal solutions for individuals, families, entrepreneurs, and businesses. We are committed to protecting your rights, securing your interests, and helping you achieve the best possible outcome.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-gold">Schedule a Consultation</a>
+        <a href="tel:08080449653" class="btn btn-outline">Speak With a Lawyer</a>
+        <a href="#contact" class="btn btn-outline">Contact Our Legal Team</a>
+      </div>
+      <div class="hero-tags">
+        <span class="hero-tag">Property &amp; Real Estate</span>
+        <span class="hero-tag">Family Law</span>
+        <span class="hero-tag">Criminal Defense</span>
+        <span class="hero-tag">Maritime Law</span>
+        <span class="hero-tag">Corporate &amp; Commercial</span>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <h3>Request a Free Case Evaluation</h3>
+      <p>Tell us briefly about your matter. A member of our legal team will respond within one business day.</p>
+      <form class="hero-form" onsubmit="event.preventDefault(); alert('Thank you. Your request has been received — our legal team will contact you shortly.');">
+        <label for="hf-name">Full name</label>
+        <input id="hf-name" type="text" placeholder="Full Name" required>
+        <label for="hf-phone">Phone</label>
+        <input id="hf-phone" type="tel" placeholder="Phone Number" required>
+        <label for="hf-area">Area of Law</label>
+        <select id="hf-area" required>
+          <option value="" disabled selected>Area of Law</option>
+          <option>Property &amp; Real Estate</option>
+          <option>Family Law</option>
+          <option>Criminal Defense</option>
+          <option>Maritime Law</option>
+          <option>Corporate &amp; Commercial</option>
+          <option>General Legal Practice</option>
+        </select>
+        <button type="submit" class="btn btn-gold">Request Free Consultation</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-visual">
+      <div class="colonnade">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="quote-mark">
+        <span class="big">&rdquo;</span>
+        <p>Practical legal solutions, strong representation, and trusted legal guidance — for every client, every matter.</p>
+      </div>
+    </div>
+    <div class="about-body">
+      <div class="eyebrow">About the Firm</div>
+      <h2>A client-focused practice built on integrity and results.</h2>
+      <p>Adebisi Akinwale &amp; Associates Law Firms is a client-focused legal practice dedicated to delivering exceptional legal services with professionalism, integrity, and excellence. Our team is committed to providing practical legal solutions, strong representation, and trusted legal guidance across a broad range of legal matters.</p>
+      <p>Whether you require assistance with property transactions, family disputes, criminal defense, maritime matters, or business-related legal issues, our firm is prepared to provide strategic advice and effective representation tailored to your needs.</p>
+      <ul class="about-points">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Experienced Representation</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Confidential Consultations</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Transparent Communication</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Strategic Legal Solutions</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PRACTICE AREAS -->
+<section class="practice" id="practice">
+  <div class="wrap">
+    <div class="section-head center" style="margin-bottom:56px;">
+      <div class="eyebrow">Areas of Practice</div>
+      <h2>Comprehensive Legal Services</h2>
+      <p>From personal legal matters to complex commercial transactions, our attorneys deliver focused, strategic counsel across the following practice areas.</p>
+    </div>
+  </div>
+  <div class="wrap" style="padding:0;max-width:1180px;">
+    <div class="practice-grid">
+      <div class="practice-card">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.5 1.33 9.6 3.4 11.67L12 20.27l8.6-8.6c2.07-2.07 1.94-5.17.82-7.09z"/></svg></div>
+        <h3>Family Law</h3>
+        <p>Compassionate, discreet counsel for life's most personal matters.</p>
+        <ul>
+          <li>Divorce &amp; Separation</li><li>Child Custody Matters</li><li>Adoption Services</li><li>Family Dispute Resolution</li>
+        </ul>
+      </div>
+      <div class="practice-card">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v6c0 5 4 9 9 9s9-4 9-9V7l-9-5z"/></svg></div>
+        <h3>Criminal Defense</h3>
+        <p>Vigorous representation to protect your rights and your future.</p>
+        <ul>
+          <li>Criminal Defense</li><li>Bail Applications</li><li>Court Representation</li><li>Rights Protection</li>
+        </ul>
+      </div>
+      <div class="practice-card">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M9 13h.01M15 9h.01M15 13h.01"/></svg></div>
+        <h3>Property &amp; Real Estate Law</h3>
+        <p>Secure and verify your property investments with confidence.</p>
+        <ul>
+          <li>Property Verification</li><li>Land Documentation</li><li>Real Estate Transactions</li><li>Property Dispute Resolution</li>
+        </ul>
+      </div>
+      <div class="practice-card">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M4 20V10l6-4 6 4v10M14 10l6 3v7"/><circle cx="6" cy="7" r="0"/></svg></div>
+        <h3>Maritime Law</h3>
+        <p>Specialized counsel for shipping, insurance, and marine disputes.</p>
+        <ul>
+          <li>Shipping &amp; Maritime Claims</li><li>Marine Insurance Matters</li><li>Maritime Disputes</li><li>Regulatory Compliance</li>
+        </ul>
+      </div>
+      <div class="practice-card">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div>
+        <h3>Corporate &amp; Commercial Law</h3>
+        <p>Sound legal foundations for growing and protecting your business.</p>
+        <ul>
+          <li>Business Registration</li><li>Contract Drafting &amp; Review</li><li>Corporate Compliance</li><li>Business Legal Advisory</li>
+        </ul>
+      </div>
+      <div class="practice-card">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></div>
+        <h3>General Legal Practice</h3>
+        <p>Reliable guidance across litigation, advisory, and documentation.</p>
+        <ul>
+          <li>Litigation</li><li>Legal Consultation</li><li>Dispute Resolution</li><li>Legal Documentation</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why" id="why">
+  <div class="colonnade" style="opacity:0.25;">
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <div class="wrap why-grid">
+    <div class="section-head" style="margin-bottom:0;">
+      <div class="eyebrow">Why Choose Us</div>
+      <h2>Advocacy built around your outcome.</h2>
+      <p>Every engagement begins with listening. From there, we build a strategy focused on the result you need — communicated clearly, every step of the way.</p>
+    </div>
+    <div class="why-list">
+      <div class="why-item"><span class="num">01</span><h4>Experienced Representation</h4><p>Seasoned attorneys across multiple practice areas.</p></div>
+      <div class="why-item"><span class="num">02</span><h4>Personalized Client Service</h4><p>Your matter, handled with individual attention.</p></div>
+      <div class="why-item"><span class="num">03</span><h4>Transparent Communication</h4><p>Clear updates at every stage of your case.</p></div>
+      <div class="why-item"><span class="num">04</span><h4>Confidential Consultations</h4><p>Discretion protected from the first conversation.</p></div>
+      <div class="why-item"><span class="num">05</span><h4>Strategic Legal Solutions</h4><p>Counsel tailored to your specific circumstances.</p></div>
+      <div class="why-item"><span class="num">06</span><h4>Strong Advocacy &amp; Results</h4><p>Committed representation focused on outcomes.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow">Client Testimonials</div>
+      <h2>Trusted by Clients Across Every Matter</h2>
+    </div>
+    <div class="t-grid">
+      <div class="t-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">The team handled my property documentation with such thoroughness. I finally felt confident my investment was protected.</p>
+        <div class="t-person">
+          <div class="t-avatar">F.O.</div>
+          <div><div class="t-name">Funke O.</div><div class="t-role">Property Client</div></div>
+        </div>
+      </div>
+      <div class="t-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">Compassionate but firm — exactly what I needed during a difficult custody matter. I always knew where things stood.</p>
+        <div class="t-person">
+          <div class="t-avatar">C.E.</div>
+          <div><div class="t-name">Chidi E.</div><div class="t-role">Family Law Client</div></div>
+        </div>
+      </div>
+      <div class="t-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">Professional, responsive, and genuinely invested in getting our business contracts right. Highly recommended.</p>
+        <div class="t-person">
+          <div class="t-avatar">A.B.</div>
+          <div><div class="t-name">Amaka B.</div><div class="t-role">Corporate Client</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow">Frequently Asked Questions</div>
+      <h2>Answers to Common Questions</h2>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq-item">
+        <div class="faq-q">How can I schedule a consultation? <span class="plus">+</span></div>
+        <div class="faq-a"><p>Call us at 0808 044 9653, email adebisiakinwale70@gmail.com, or complete the consultation form below and a member of our team will respond within one business day.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What legal services do you provide? <span class="plus">+</span></div>
+        <div class="faq-a"><p>We provide services across family law, criminal defense, property and real estate law, maritime law, corporate and commercial law, civil litigation, and general legal practice.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you handle property and land disputes? <span class="plus">+</span></div>
+        <div class="faq-a"><p>Yes. Our property and real estate team assists with land documentation, property verification, transactions, and dispute resolution.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can your firm represent clients in court? <span class="plus">+</span></div>
+        <div class="faq-a"><p>Yes, we provide full court representation across our practice areas, including criminal defense, family matters, and civil litigation.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What documents should I bring to my consultation? <span class="plus">+</span></div>
+        <div class="faq-a"><p>Please bring any relevant identification, contracts, correspondence, or documentation related to your matter. Our team will advise on specifics when you schedule your consultation.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <div class="eyebrow">Get In Touch</div>
+      <h2>Speak With a Lawyer Today</h2>
+      <p>Reach out for a free initial consultation. We respond promptly and treat every inquiry in strict confidence.</p>
+
+      <div class="contact-line">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div><div class="lbl">Phone</div><div class="val"><a href="tel:08080449653">0808 044 9653</a></div></div>
+      </div>
+      <div class="contact-line">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" style="display:none"/><path d="M22 6 12 13 2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></div>
+        <div><div class="lbl">Email</div><div class="val"><a href="mailto:adebisiakinwale70@gmail.com">adebisiakinwale70@gmail.com</a></div></div>
+      </div>
+      <div class="contact-line">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><div class="lbl">Consultations</div><div class="val">By appointment · In-person &amp; Virtual</div></div>
+      </div>
+
+      <div class="quick-actions">
+        <a href="tel:08080449653" class="btn btn-gold">Call Now</a>
+        <a href="mailto:adebisiakinwale70@gmail.com" class="btn btn-outline-navy">Email Us</a>
+        <a href="https://wa.me/2348080449653" target="_blank" rel="noopener" class="btn whatsapp-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.92C21.96 6.45 17.5 2 12.04 2zm5.8 14.06c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.12.11-1.8-.11-.42-.13-.96-.31-1.65-.6-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.02-2.41.27-.29.58-.36.78-.36.2 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.82 2.01.89 2.16.07.15.12.32.02.51-.1.19-.15.31-.3.48-.15.17-.31.37-.44.5-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12.99 2.06 1.3 2.35 1.45.29.15.46.13.63-.08.17-.2.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.13.07.72-.17 1.4z"/></svg>
+          WhatsApp Us
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <h3>Consultation Request Form</h3>
+      <p>Complete this form and our legal team will get back to you promptly and in confidence.</p>
+      <form onsubmit="event.preventDefault(); alert('Thank you for reaching out. Your consultation request has been received.');">
+        <div class="form-row">
+          <div class="field">
+            <label for="cf-first">First Name</label>
+            <input id="cf-first" type="text" placeholder="First Name" required>
+          </div>
+          <div class="field">
+            <label for="cf-last">Last Name</label>
+            <input id="cf-last" type="text" placeholder="Last Name" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="cf-email">Email Address</label>
+            <input id="cf-email" type="email" placeholder="Email Address" required>
+          </div>
+          <div class="field">
+            <label for="cf-phone">Phone Number</label>
+            <input id="cf-phone" type="tel" placeholder="Phone Number" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="cf-area">Area of Legal Need</label>
+          <select id="cf-area" required>
+            <option value="" disabled selected>Select an Area of Practice</option>
+            <option>Property &amp; Real Estate Law</option>
+            <option>Family Law</option>
+            <option>Criminal Defense</option>
+            <option>Maritime Law</option>
+            <option>Corporate &amp; Commercial Law</option>
+            <option>Civil Litigation</option>
+            <option>General Legal Practice</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cf-msg">Case Details</label>
+          <textarea id="cf-msg" placeholder="Briefly describe your legal matter..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold">Submit Consultation Request</button>
+        <p class="form-note">All inquiries are confidential. Submitting this form does not create an attorney-client relationship.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="colonnade" style="opacity:0.18;">
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <div class="brand-name">Adebisi Akinwale <em style="color:var(--gold);font-style:normal;">&amp;</em> Associates</div>
+      <p>A client-focused legal practice delivering strategic counsel, strong advocacy, and personalized legal solutions for individuals, families, and businesses.</p>
+    </div>
+    <div>
+      <h5>The Firm</h5>
+      <ul>
+        <li><a href="#about">About the Firm</a></li>
+        <li><a href="#practice">Practice Areas</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Practice Areas</h5>
+      <ul>
+        <li><a href="#practice">Family Law</a></li>
+        <li><a href="#practice">Criminal Defense</a></li>
+        <li><a href="#practice">Property &amp; Real Estate</a></li>
+        <li><a href="#practice">Corporate &amp; Commercial</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:08080449653">0808 044 9653</a></li>
+        <li><a href="mailto:adebisiakinwale70@gmail.com">adebisiakinwale70@gmail.com</a></li>
+        <li><a href="#contact">Schedule a Consultation</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <div>&copy; <span id="year"></span> Adebisi Akinwale &amp; Associates Law Firms. All rights reserved.</div>
+    <div class="legal-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms &amp; Conditions</a>
+      <a href="#">Legal Disclaimer</a>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a href="tel:08080449653" class="call">Call Now</a>
+  <a href="https://wa.me/2348080449653" target="_blank" rel="noopener" class="wa">WhatsApp</a>
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item=>{
+    item.querySelector('.faq-q').addEventListener('click',()=>{
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+      if(!wasOpen) item.classList.add('open');
+    });
+  });
+
+  // Mobile menu toggle
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.primary-nav');
+  toggle.addEventListener('click',()=>{
+    const open = nav.style.display === 'flex';
+    nav.style.display = open ? 'none' : 'flex';
+    nav.style.cssText += open ? '' : 'position:fixed;top:84px;left:0;right:0;background:#0A1628;flex-direction:column;padding:24px 28px;gap:20px;border-top:1px solid rgba(201,162,39,0.15);';
+  });
+
+  // Header scroll shadow
+  window.addEventListener('scroll',()=>{
+    const h = document.querySelector('header');
+    h.style.boxShadow = window.scrollY > 20 ? '0 8px 24px rgba(0,0,0,0.25)' : 'none';
+  });
+</script>
+
+</body>
+</html>
